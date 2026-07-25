@@ -1,0 +1,291 @@
+/* ====================== GLOBAL CONTAINER ====================== */
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;  /* 📌 Main fix — content top la align */
+  align-items: center;
+  background: linear-gradient(135deg, #e7f2ef, #d8f0ea);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px;
+}
+
+/* ====================== HEADER ====================== */
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 600px;
+  margin-bottom: 20px;
+}
+
+.nav .btn {
+  margin-left: 10px;
+}
+
+/* ====================== HEADINGS ====================== */
+h1 {
+  margin-bottom: 20px;
+  color: #000;
+  font-size: 2rem;
+  text-align: center;
+}
+
+h2,
+h3 {
+  color: #000;
+}
+
+/* ====================== BUTTONS ====================== */
+.btn {
+  background: linear-gradient(to right, #a1c2bd, #9fc8c0);
+  color: black;
+  font-weight: bold;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: linear-gradient(to right, #90b3ad, #7ea59f);
+  transform: scale(1.03);
+}
+
+.logout-btn {
+  padding: 8px 14px;
+  font-size: 0.9rem;
+}
+
+/* ====================== DOCTOR & PHARMACY DASHBOARD ====================== */
+.doctor-dashboard,
+.pharmacy-dashboard {
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 450px;
+  margin-bottom: 10px;
+}
+
+/* ====================== PRESCRIPTION FORM ====================== */
+.prescription-form {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  width: 450px;
+  max-width: 90%;
+  margin-top: 20px;
+  animation: fadeIn 0.6s ease;
+}
+
+.prescription-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #000;
+}
+
+.prescription-form h3 {
+  margin-top: 15px;
+  color: #2f4f4f;
+  font-size: 1rem;
+  margin-bottom: 8px;
+  border-left: 4px solid #a1c2bd;
+  padding-left: 8px;
+}
+
+.prescription-form input,
+.prescription-form select,
+.prescription-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+.prescription-form input:focus,
+.prescription-form select:focus,
+.prescription-form textarea:focus {
+  outline: none;
+  border-color: #7ea59f;
+  box-shadow: 0 0 5px rgba(126, 165, 159, 0.4);
+}
+
+.prescription-form button {
+  margin-top: 10px;
+  background: linear-gradient(to right, #a1c2bd, #9fc8c0);
+  color: black;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+  width: 100%;
+}
+
+.prescription-form button:hover {
+  background: linear-gradient(to right, #90b3ad, #7ea59f);
+  transform: scale(1.03);
+}
+
+/* ====================== TABLE ====================== */
+.pharmacy-dashboard table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.pharmacy-dashboard th,
+.pharmacy-dashboard td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+  font-size: 14px;
+}
+
+.pharmacy-dashboard th {
+  background: linear-gradient(to right, #a1c2bd, #9fc8c0);
+  color: black;
+  font-weight: bold;
+}
+
+.pharmacy-dashboard tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.pharmacy-dashboard button {
+  background-color: #a1c2bd;
+  color: black;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.pharmacy-dashboard button:hover {
+  background-color: #90b3ad;
+  transform: scale(1.05);
+}
+
+/* ====================== LOGIN ====================== */
+.login-container {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 400px;
+  max-width: 90%;
+  margin-top: 40px;
+  text-align: center;
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+  font-size: 1.6rem;
+  color: #000;
+}
+
+.login-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.login-container label {
+  text-align: left;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.login-container select,
+.login-container input {
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.login-container input:focus,
+.login-container select:focus {
+  outline: none;
+  border-color: #7ea59f;
+  box-shadow: 0 0 5px rgba(126, 165, 159, 0.4);
+}
+
+.login-container button {
+  background: linear-gradient(to right, #a1c2bd, #9fc8c0);
+  color: black;
+  padding: 10px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-container button:hover {
+  background: linear-gradient(to right, #90b3ad, #7ea59f);
+  transform: scale(1.05);
+}
+
+/* ====================== ANIMATIONS ====================== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ====================== RESPONSIVE ====================== */
+@media (max-width: 600px) {
+  .prescription-form,
+  .login-container,
+  .doctor-dashboard {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .dashboard-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  .app-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
